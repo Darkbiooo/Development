@@ -1,0 +1,42 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+    display: grid;
+    justify-content: center;
+    margin: 250px;
+    background-color: silver;
+    /* background-image: url(/Weather_app/background.jpg); */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    text-align: center;
+}
+
+#Btn {
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 10px;
+    width: 20%;
+    font-size: 1.2rem;
+    transition: transform 0.1s ease-in-out;
+}
+#Btn:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+    
+}
+
+input {
+    border-radius: 10px;
+    height: 25px;
+    width: 200px;
+    text-align: center;
+    font-size: 15px;
+    font-family:'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    outline: none;
+    border: 2px solid black;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
